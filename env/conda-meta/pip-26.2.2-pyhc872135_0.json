@@ -4,9 +4,9 @@
   "channel": "https://repo.anaconda.com/pkgs/main/noarch",
   "constrains": [],
   "depends": [
-    "python >=3.10,<3.14.0a0",
     "setuptools",
-    "wheel"
+    "wheel",
+    "python >=3.10,<3.14.0a0"
   ],
   "extracted_package_dir": "/opt/anaconda3/pkgs/pip-26.2.2-pyhc872135_0",
   "files": [

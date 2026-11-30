@@ -4,19 +4,19 @@
   "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
   "constrains": [],
   "depends": [
+    "pip",
+    "tzdata",
+    "libzlib >=1.3.2,<2.0a0",
     "bzip2 >=1.0.8,<2.0a0",
-    "libexpat >=2.9.0,<3.0a0",
+    "openssl >=3.5.9,<4.0a0",
     "libffi >=3.4,<3.5",
     "libffi >=3.4.8,<3.5.0a0",
-    "libzlib >=1.3.2,<2.0a0",
-    "ncurses >=6.6,<7.0a0",
-    "openssl >=3.5.9,<4.0a0",
     "readline >=8.3,<9.0a0",
-    "sqlite >=3.53.4,<4.0a0",
     "tk >=8.6.15,<8.7.0a0",
-    "tzdata",
     "xz >=5.8.4,<6.0a0",
-    "pip"
+    "sqlite >=3.53.4,<4.0a0",
+    "libexpat >=2.9.0,<3.0a0",
+    "ncurses >=6.6,<7.0a0"
   ],
   "extracted_package_dir": "/opt/anaconda3/pkgs/python-3.10.22-h478e877_1",
   "files": [
@@ -2170,7 +2170,7 @@
         "path_type": "hardlink",
         "prefix_placeholder": "/Users/ec2-user/croot/python-split_1793305556704/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold",
         "sha256": "5c3c6d2f4e8a97935cd839cd1b1d8654fc05375bd16d4a126801acaa2f40eff1",
-        "sha256_in_prefix": "6826d8fc4acd39b5ef518e984962f9f5623cb819e582e27995965a38f4a1e327",
+        "sha256_in_prefix": "b9cbd0632ff82150ae36bdc69fe7e64e314a4f607a3817b3c3c1e61297821f3f",
         "size_in_bytes": 3919456
       },
       {
@@ -3322,7 +3322,7 @@
         "path_type": "hardlink",
         "prefix_placeholder": "/Users/ec2-user/croot/python-split_1793305556704/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold",
         "sha256": "0c9441bc740aa83ca9ddc64c54319820b3d5dd77b554e03bb55e2883281d383d",
-        "sha256_in_prefix": "8e60a51ff814cff9f861c0e6ec8fa9fec89d2d145cef4a8592dc9f3cdd3488d1",
+        "sha256_in_prefix": "69c67305af0d98cee427a3922ffc13ba9afc7705274e9b976e551f7a8472f260",
         "size_in_bytes": 3928912
       },
       {

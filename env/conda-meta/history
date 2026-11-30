@@ -1,4 +1,4 @@
-==> 2026-11-26 22:07:09 <==
+==> 2026-11-28 10:17:44 <==
 # cmd: /opt/anaconda3/bin/conda create -p env python=3.10 -y
 # conda version: 24.9.2
 +defaults/noarch::ca-certificates-2026.11.5-h59cdc77_0
@@ -21,3 +21,47 @@
 +defaults/osx-arm64::xz-5.8.4-h9596fca_0
 +defaults/osx-arm64::zlib-1.3.2-hb4cf58c_0
 # update specs: ['python=3.10']
+==> 2026-11-28 17:47:44 <==
+# cmd: /opt/anaconda3/bin/conda install -c conda-forge --prefix /Users/mananshah/Documents/genAI_bootcamp/projects/Investment-Research-Agent/env ipykernel -y
+# conda version: 24.9.2
+-defaults/noarch::ca-certificates-2026.11.5-h59cdc77_0
+-defaults/osx-arm64::openssl-3.5.9-ha0b305a_0
++conda-forge/noarch::appnope-1.0.0-pyhcf101f3_0
++conda-forge/noarch::asttokens-3.0.2-pyhd8ed1ab_0
++conda-forge/noarch::ca-certificates-2026.11.20-hbd8a1cb_0
++conda-forge/noarch::comm-0.2.3-pyhe01879c_0
++conda-forge/noarch::decorator-5.3.1-pyhd8ed1ab_0
++conda-forge/noarch::exceptiongroup-1.3.1-pyhd8ed1ab_0
++conda-forge/noarch::executing-2.2.1-pyhd8ed1ab_0
++conda-forge/noarch::ipykernel-7.3.0-pyh01cf8df_0
++conda-forge/noarch::ipython-8.37.0-pyh8f84b5b_0
++conda-forge/noarch::jedi-0.20.0-pyhcf101f3_0
++conda-forge/noarch::jupyter_client-8.10.0-pyhcf101f3_0
++conda-forge/noarch::jupyter_core-5.9.1-pyhc90fa1f_0
++conda-forge/noarch::matplotlib-inline-0.2.2-pyhd8ed1ab_0
++conda-forge/noarch::nest-asyncio2-1.7.2-pyhcf101f3_0
++conda-forge/noarch::parso-0.8.7-pyhcf101f3_0
++conda-forge/noarch::pexpect-4.9.0-pyhd8ed1ab_1
++conda-forge/noarch::pickleshare-0.7.5-pyhd8ed1ab_1004
++conda-forge/noarch::platformdirs-4.11.5-pyhcf101f3_0
++conda-forge/noarch::prompt-toolkit-3.0.53-pyha770c72_0
++conda-forge/noarch::ptyprocess-0.7.0-pyhd8ed1ab_1
++conda-forge/noarch::pure_eval-0.2.3-pyhd8ed1ab_1
++conda-forge/noarch::pygments-2.21.0-pyhcf101f3_0
++conda-forge/noarch::python-dateutil-2.9.0.post0-pyhe01879c_2
++conda-forge/noarch::six-1.17.0-pyhe01879c_1
++conda-forge/noarch::stack_data-0.6.3-pyhd8ed1ab_1
++conda-forge/noarch::traitlets-5.16.1-pyhcf101f3_0
++conda-forge/noarch::typing_extensions-4.16.0-pyhcf101f3_0
++conda-forge/noarch::wcwidth-0.8.3-pyhcf101f3_0
++conda-forge/osx-arm64::krb5-1.22.2-h34f8a20_2
++conda-forge/osx-arm64::libedit-3.1.20260512-pl5321h26f1114_0
++conda-forge/osx-arm64::libsodium-1.0.22-h74c22ad_3
++conda-forge/osx-arm64::openssl-3.6.5-h55eecbc_0
++conda-forge/osx-arm64::psutil-7.2.2-py310hbbcf1ca_2
++conda-forge/osx-arm64::python_abi-3.10-2_cp310
++conda-forge/osx-arm64::zeromq-4.3.5-h6eb0046_12
++defaults/osx-arm64::debugpy-1.8.21-py310h50f4ffc_0
++defaults/osx-arm64::pyzmq-27.2.0-py310he879e3b_0
++defaults/osx-arm64::tornado-6.5.10-py310haa24f5a_0
+# update specs: ['ipykernel']

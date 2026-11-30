@@ -6,8 +6,8 @@
   "depends": [
     "__osx >=12.1",
     "libzlib >=1.3.2,<2.0a0",
-    "ncurses >=6.6,<7.0a0",
     "readline >=8.3,<9.0a0",
+    "ncurses >=6.6,<7.0a0",
     "zlib >=1.3.2,<2.0a0"
   ],
   "extracted_package_dir": "/opt/anaconda3/pkgs/sqlite-3.54.1-h1cce5ff_0",
