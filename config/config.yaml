@@ -1,8 +1,9 @@
 vector_db:
-  index_name: "investment-research"
+  index_name: "economic-research"
 
 retriever:
   top_k: 3
+  score_threshold: 0.5
 
 embedding_model:
   provider: "google"

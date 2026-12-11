@@ -56,7 +56,7 @@ for chat in st.session_state.messages:
 
 # Chat input box at bottom
 with st.form(key="chat_form", clear_on_submit=True):
-    user_input = st.text_input("Your message", placeholder="e.g. Tell me about NIFTY 50")
+    user_input = st.text_input("Your message", placeholder="e.g. Tell me about S&P 500")
     submit_button = st.form_submit_button("Send")
 
 if submit_button and user_input.strip():
