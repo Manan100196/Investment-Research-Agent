@@ -1,0 +1,6 @@
+[ 2026-12-12 23:16:15,567 ] 6282 google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+[ 2026-12-12 23:16:17,389 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 23:16:20,247 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 23:16:20,258 ] 76 my_agentic_app - INFO - Tavily invoked | Query: Indian stock market outlook 2025 top stock picks large cap mid cap small cap tariffs inflation
+[ 2026-12-12 23:16:23,452 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 23:16:48,929 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"

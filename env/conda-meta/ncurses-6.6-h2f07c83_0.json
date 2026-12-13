@@ -3554,7 +3554,7 @@
         "path_type": "hardlink",
         "prefix_placeholder": "/Users/ec2-user/croot/ncurses_1787316823152/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
         "sha256": "229959804b7378a8ed5c1c9d18bef023348901ced7a70dfff4235c113f011895",
-        "sha256_in_prefix": "2beac6d4dd592d301925bb0baad9402588304cb27787ac2f92f0a55d4354310c",
+        "sha256_in_prefix": "a86abf2eebf86717514c9ce1bdc201a1c52c9f3fac72a41a16034bb5ae7f7bc1",
         "size_in_bytes": 234384
       },
       {
@@ -3632,7 +3632,7 @@
         "path_type": "hardlink",
         "prefix_placeholder": "/Users/ec2-user/croot/ncurses_1787316823152/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
         "sha256": "10a604297d7b56b1eb3333436920207b5b3c23752d8e98f14e4d5d0ee5824f2d",
-        "sha256_in_prefix": "1a7ba288f02fbf269095f0296205b3d9c75d7f86323f43c9b39af7c405f3d7fe",
+        "sha256_in_prefix": "518f29ac9bcc96f562c3638f9281c28cfd98e976ebc46f7706c9e3604db7397f",
         "size_in_bytes": 238464
       },
       {
