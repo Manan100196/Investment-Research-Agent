@@ -13,7 +13,7 @@ class GraphBuilder:
     def __init__(self):
         self.model_loader=ModelLoader()
         self.llm = self.model_loader.load_llm()
-        self.tools = [retriever_tool, financials_tool, tavilytool]
+        self.tools = [retriever_tool, tool(tavily_search), get_financial_ratios, get_stock_news]
         llm_with_tools = self.llm.bind_tools(tools=self.tools)
         self.llm_with_tools = llm_with_tools
         self.graph = None

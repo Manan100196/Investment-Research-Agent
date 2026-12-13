@@ -44,6 +44,6 @@ async def query_chatbot(request: QuestionRequest):
         else:
             final_output = str(result)
         
-        return {"answer": final_output}
+        return {"answer": final_output[0]['text']}
     except Exception as e:
         return JSONResponse(status_code=500, content={"error": str(e)})

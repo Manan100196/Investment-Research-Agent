@@ -1,0 +1,53 @@
+[ 2026-12-12 21:00:01,565 ] 6282 google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+[ 2026-12-12 21:00:03,690 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:00:06,556 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:00:06,575 ] 105 my_agentic_app - INFO - Financial ratios completed
+[ 2026-12-12 21:00:06,576 ] 120 my_agentic_app - INFO - Stock news review completed
+[ 2026-12-12 21:00:06,577 ] 76 my_agentic_app - INFO - Tavily invoked | Query: GOOGL current stock price Alphabet market cap 2025
+[ 2026-12-12 21:00:06,578 ] 76 my_agentic_app - INFO - Tavily invoked | Query: latest US macroeconomic news inflation interest rates GDP 2025 impact tech stocks
+[ 2026-12-12 21:00:06,769 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 21:00:09,591 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 21:00:12,534 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:00:12,540 ] 32 my_agentic_app - INFO - Retriever invoked | Query: How do macroeconomic factors like GDP, inflation, interest rates, and tech valuation impact equity valuations and corporate performance?
+[ 2026-12-12 21:00:13,090 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+[ 2026-12-12 21:00:13,380 ] 53 my_agentic_app - INFO - Retriever completed | Results: 3
+[ 2026-12-12 21:00:31,383 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:04:55,157 ] 6282 google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+[ 2026-12-12 21:04:57,417 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:05:00,461 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:05:00,469 ] 105 my_agentic_app - INFO - Financial ratios completed
+[ 2026-12-12 21:05:00,470 ] 120 my_agentic_app - INFO - Stock news review completed
+[ 2026-12-12 21:05:00,471 ] 76 my_agentic_app - INFO - Tavily invoked | Query: Nvidia NVDA current stock price today market close 2025
+[ 2026-12-12 21:05:00,539 ] 76 my_agentic_app - INFO - Tavily invoked | Query: latest macroeconomic news Federal Reserve interest rates inflation GDP 2025 tech impact
+[ 2026-12-12 21:05:00,543 ] 32 my_agentic_app - INFO - Retriever invoked | Query: How do interest rates and inflation affect growth stock and semiconductor equity valuations?
+[ 2026-12-12 21:05:00,840 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+[ 2026-12-12 21:05:01,076 ] 53 my_agentic_app - INFO - Retriever completed | Results: 3
+[ 2026-12-12 21:05:03,842 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 21:05:03,958 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 21:05:06,364 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:05:06,373 ] 76 my_agentic_app - INFO - Tavily invoked | Query: NVDA Nvidia stock price market cap trailing PE forward PE PEG gross margin 2025
+[ 2026-12-12 21:05:10,153 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 21:05:34,181 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:07:37,237 ] 6282 google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+[ 2026-12-12 21:07:38,488 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:07:41,767 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:07:41,775 ] 76 my_agentic_app - INFO - Tavily invoked | Query: stocks to avoid not to buy US market 2025 2026 overvalued high debt
+[ 2026-12-12 21:07:41,776 ] 32 my_agentic_app - INFO - Retriever invoked | Query: How do interest rates, inflation, and economic growth impact equity valuations and which types of companies or stocks are most vulnerable?
+[ 2026-12-12 21:07:42,178 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+[ 2026-12-12 21:07:42,409 ] 53 my_agentic_app - INFO - Retriever completed | Results: 3
+[ 2026-12-12 21:07:46,392 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 21:07:48,529 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:07:48,537 ] 32 my_agentic_app - INFO - Retriever invoked | Query: P/E ratios corporate profits as share of GDP valuation decomposition
+[ 2026-12-12 21:07:48,932 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+[ 2026-12-12 21:07:49,150 ] 53 my_agentic_app - INFO - Retriever completed | Results: 3
+[ 2026-12-12 21:07:53,650 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:07:53,679 ] 76 my_agentic_app - INFO - Tavily invoked | Query: "stocks to avoid" "sell rating" Wall street consensus 2024 2025 overvalued
+[ 2026-12-12 21:07:57,534 ] 79 my_agentic_app - INFO - Tavily execution successful
+[ 2026-12-12 21:08:02,453 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:08:02,462 ] 105 my_agentic_app - INFO - Financial ratios completed
+[ 2026-12-12 21:08:02,463 ] 105 my_agentic_app - INFO - Financial ratios completed
+[ 2026-12-12 21:08:02,464 ] 105 my_agentic_app - INFO - Financial ratios completed
+[ 2026-12-12 21:08:07,580 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"
+[ 2026-12-12 21:08:07,596 ] 105 my_agentic_app - INFO - Financial ratios completed
+[ 2026-12-12 21:08:07,597 ] 105 my_agentic_app - INFO - Financial ratios completed
+[ 2026-12-12 21:09:02,777 ] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent "HTTP/1.1 200 OK"

@@ -1,8 +1,12 @@
 README.md
 setup.py
+agent/__init__.py
+agent/workflow.py
 config/__init__.py
 custom_logging/__init__.py
 custom_logging/logger.py
+data_models/__init__.py
+data_models/models.py
 exception/__init__.py
 exception/exceptions.py
 investment_research_system.egg-info/PKG-INFO
